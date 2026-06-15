@@ -1,0 +1,34 @@
+%% flowchart skill — worked example
+%% Date: 2026-06-15
+%% Purpose: refund-eligibility decision flow (generic demo of the logic-first method)
+%% Logic table (2 binary conditions -> all 2^2 = 4 rows covered) is in examples/README.md
+%%
+%% This file is the Phase-3 RENDER of a verified decision table — not a freehand
+%% drawing. Render it with:
+%%   npx -y -p @mermaid-js/mermaid-cli mmdc -s 3 -i example.mmd -o example.png
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#eef4fb','primaryTextColor':'#1c2c4c','primaryBorderColor':'#5b7ea8','lineColor':'#4a5568','fontSize':'14px'}}}%%
+flowchart TD
+    START([Refund requested]):::terminal
+    C1{Within 30 days?}:::decision
+    C2{Item unopened?}:::decision
+    FULL(Approve full refund):::action
+    CREDIT(Issue store credit):::action
+    DENY(Deny refund + log reason):::error
+    LOG[/write decision to orders DB/]:::external
+    DONE([Decision recorded]):::terminal
+
+    START --> C1
+    C1 -->|yes| C2
+    C1 -->|no| DENY
+    C2 -->|yes| FULL
+    C2 -->|no| CREDIT
+    FULL --> LOG
+    CREDIT --> LOG
+    DENY --> LOG
+    LOG --> DONE
+
+    classDef terminal fill:#1c2c4c,stroke:#1c2c4c,color:#ffffff
+    classDef action fill:#eef4fb,stroke:#5b7ea8,color:#1c2c4c
+    classDef decision fill:#fdf3e3,stroke:#c98a42,color:#5a3d1a
+    classDef external fill:#f3eefb,stroke:#8a6db1,color:#3d2a5a
+    classDef error fill:#fbeeee,stroke:#b15858,color:#5a1c1c

@@ -1,0 +1,13 @@
+{
+  "name": "flowchart",
+  "version": "0.1.0",
+  "description": "Logic-first flowchart generator for Claude Code. Derives a completeness-checked decision/trace table FIRST, verifies it, then renders Mermaid + PNG. Prevents 'boxes around English' diagrams.",
+  "author": {
+    "name": "David Chen",
+    "url": "https://github.com/DavidChen-006"
+  },
+  "homepage": "https://github.com/DavidChen-006/flowchart-skill",
+  "repository": "https://github.com/DavidChen-006/flowchart-skill",
+  "license": "MIT",
+  "keywords": ["flowchart", "diagram", "mermaid", "claude-code", "skill", "decision-table", "logic-first", "visualization", "architecture"]
+}

@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Node (mermaid-cli is run via npx, but ignore any local installs)
+node_modules/
+package-lock.json
+
+# Rendered output and render scratch — these are generated, not source.
+# Charts land in ~/.claude/flowcharts/ (.mmd) and ~/Downloads/ (.png) at runtime;
+# do not commit generated PNGs or inspection crops.
+*.png
+/tmp/
+scratch/
+*-inspect*.png
+*-bottom.png
+*-top.png
+insp-*.png

@@ -1,0 +1,24 @@
+{
+  "name": "flowchart-skill",
+  "owner": {
+    "name": "David Chen",
+    "url": "https://github.com/DavidChen-006"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the logic-first /flowchart plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "flowchart",
+      "description": "Logic-first flowchart generator. Derives a completeness-checked decision/trace table first, verifies it, then renders Mermaid + PNG.",
+      "version": "0.1.0",
+      "author": {
+        "name": "David Chen",
+        "url": "https://github.com/DavidChen-006"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/DavidChen-006/flowchart-skill"
+    }
+  ]
+}
