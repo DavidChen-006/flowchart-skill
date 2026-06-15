@@ -1,12 +1,7 @@
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#eef4fb','primaryTextColor':'#1c2c4c','primaryBorderColor':'#5b7ea8','lineColor':'#4a5568','fontSize':'14px'}}}%%
-%% flowchart skill — worked example
-%% Date: 2026-06-15
-%% Purpose: refund-eligibility decision flow (generic demo of the logic-first method)
-%% Logic table (2 binary conditions -> all 2^2 = 4 rows covered) is in examples/README.md
-%%
-%% This file is the Phase-3 RENDER of a verified decision table — not a freehand
-%% drawing. Render it with:
-%%   npx -y -p @mermaid-js/mermaid-cli mmdc -s 3 -i example.mmd -o example.png
+%% flowchart skill - worked example: refund-eligibility decision flow (generic demo)
+%% Logic-first render of a verified 2x2 decision table (logic table in examples/README.md)
+%% Render: npx -y -p @mermaid-js/mermaid-cli mmdc -s 3 -i example.mmd -o example.png
 flowchart TD
     START([Refund requested]):::terminal
     C1{Within 30 days?}:::decision
